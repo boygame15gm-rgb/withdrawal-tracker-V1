@@ -1,0 +1,6 @@
+# Never commit personal finance exports or local test artifacts
+backup_*.json
+*ยอดเบิก*.json
+*.log
+.DS_Store
+Thumbs.db
